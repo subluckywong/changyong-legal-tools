@@ -1,0 +1,15 @@
+# 本仓库只放介绍文档，以下内容永不入库
+*.docx
+*.doc
+*.zip
+*.key
+*.pem
+.env
+.env.*
+*secret*
+*密钥*
+keys.db
+*.db
+__pycache__/
+node_modules/
+.DS_Store
